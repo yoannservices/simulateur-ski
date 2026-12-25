@@ -1,6 +1,6 @@
 # Simulateur de ski
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 > Ancien nom : Steep Peaks. Les clés de sauvegarde gardent l’ancien nom.
 
@@ -46,7 +46,7 @@ Manette supportée (sticks, A saut, grabs, X recommencer, Y caméra, LB/RB chang
 Servir le dossier `public/web/` puis ouvrir `loisirs/simulateur-ski/index.html` :
 
 ```
-npx --yes http-server . -p 5180 -c-1 -o
+python -m http.server 8000
 ```
 
 ## Arborescence
